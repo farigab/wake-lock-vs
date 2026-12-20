@@ -1,0 +1,9 @@
+.gitignore
+.vscodeignore
+.github/**
+src/**
+scripts/**
+tsconfig.json
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*

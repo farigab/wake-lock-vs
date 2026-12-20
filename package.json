@@ -1,0 +1,57 @@
+{
+  "name": "wake-lock",
+  "displayName": "Wake Lock",
+  "description": "Keep your computer awake while you work in VS Code.",
+  "icon": "assets/icon.png",
+  "version": "0.0.1",
+  "publisher": "farigab",
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "wakeLock.toggle",
+        "title": "Wake Lock: Toggle"
+      },
+      {
+        "command": "wakeLock.enable",
+        "title": "Wake Lock: Keep Awake"
+      },
+      {
+        "command": "wakeLock.disable",
+        "title": "Wake Lock: Allow Sleep"
+      }
+    ],
+    "configuration": {
+      "title": "Wake Lock",
+      "properties": {
+        "wakeLock.activateOnStartup": {
+          "type": "boolean",
+          "default": false,
+          "description": "Keep the computer awake automatically when VS Code starts."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "build:icon": "node scripts/render-icon.js",
+    "vscode:prepublish": "npm run build:icon && npm run compile",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/vscode": "^1.85.0",
+    "sharp": "^0.35.6",
+    "typescript": "^5.3.3"
+  }
+}
