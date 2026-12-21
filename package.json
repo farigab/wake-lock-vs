@@ -1,9 +1,9 @@
 {
   "name": "wake-lock",
   "displayName": "Wake Lock",
-  "description": "Keep your computer awake while you work in VS Code.",
+  "description": "Keep your computer awake while AI agents work in VS Code.",
   "icon": "assets/icon.png",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "publisher": "farigab",
   "license": "SEE LICENSE IN LICENSE",
   "repository": {

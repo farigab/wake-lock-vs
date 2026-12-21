@@ -1,17 +1,51 @@
-# Wake Lock
+<div align="center">
+  <img src="assets/icon.png" alt="Wake Lock icon" width="128" height="128" />
+  <h1>Wake Lock</h1>
+  <p>Keep your computer awake while AI agents work in VS Code.</p>
+</div>
 
-Keep your computer awake from VS Code. Click the status bar item or run **Wake Lock: Toggle** from the Command Palette.
+Wake Lock prevents your computer from going to sleep while you work through a long-running task, build, or AI agent session. Turn it on when you need it and turn it off when you're done.
 
-Commands:
+## Get started
 
-- **Wake Lock: Keep Awake** starts the system wake lock.
-- **Wake Lock: Allow Sleep** stops it.
-- **Wake Lock: Toggle** switches between the two states.
+1. Install **Wake Lock**.
+2. Click **Sleep allowed** in the VS Code status bar, or run **Wake Lock: Keep Awake** from the Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`).
+3. The status bar changes to **Awake** while the lock is active.
+4. Click the status item again or run **Wake Lock: Allow Sleep** when you want normal sleep behavior back.
 
-Set `farigab.wakeLock.activateOnStartup` to `true` to start the lock whenever VS Code opens. The lock ends when it is disabled or the extension host exits.
+Wake Lock does not detect when an AI agent starts or finishes. Activate it before a task, then disable it when the task is complete.
 
-The extension uses `SetThreadExecutionState` through PowerShell on Windows, `caffeinate` on macOS, and `systemd-inhibit` on Linux.
+## Commands
+
+| Command | What it does |
+| --- | --- |
+| **Wake Lock: Keep Awake** | Prevents the computer from going to sleep. |
+| **Wake Lock: Allow Sleep** | Stops the wake lock and restores normal sleep behavior. |
+| **Wake Lock: Toggle** | Switches between the two states. |
+
+## Start automatically
+
+To enable the wake lock whenever VS Code starts, add this to your user or workspace `settings.json`:
+
+```json
+{
+  "farigab.wakeLock.activateOnStartup": true
+}
+```
+
+The lock is released when you turn it off or when the VS Code extension host exits.
+
+## Platform support
+
+- **Windows:** Uses `SetThreadExecutionState` through PowerShell. The display can still turn off according to your power settings.
+- **macOS:** Uses the built-in `caffeinate` command.
+- **Linux:** Uses `systemd-inhibit`; a systemd-based session is required.
 
 ## Development
 
-Run `npm install`, then `npm run compile`. Press F5 in VS Code to launch an Extension Development Host.
+```sh
+npm ci
+npm run vscode:prepublish
+```
+
+Press `F5` in VS Code to launch an Extension Development Host. See [TESTING.md](TESTING.md) for the manual platform checks.
