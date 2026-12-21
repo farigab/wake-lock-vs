@@ -37,9 +37,9 @@ The lock is released when you turn it off or when the VS Code extension host exi
 
 ## Platform support
 
-- **Windows:** Uses `SetThreadExecutionState` through PowerShell. The display can still turn off according to your power settings.
-- **macOS:** Uses the built-in `caffeinate` command.
-- **Linux:** Uses `systemd-inhibit`; a systemd-based session is required.
+- **Windows:** Uses `SetThreadExecutionState` through PowerShell to keep the system and display awake. The extension confirms the Windows API accepted the request.
+- **macOS:** Uses the built-in `caffeinate` command to prevent system and display idle sleep.
+- **Linux:** Uses `systemd-inhibit` to block idle and sleep actions. Display behavior can also depend on your desktop environment.
 
 ## Development
 

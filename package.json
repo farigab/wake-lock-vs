@@ -3,7 +3,7 @@
   "displayName": "Wake Lock",
   "description": "Keep your computer awake while AI agents work in VS Code.",
   "icon": "assets/icon.png",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "publisher": "farigab",
   "license": "SEE LICENSE IN LICENSE",
   "repository": {
