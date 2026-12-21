@@ -3,7 +3,7 @@
   "displayName": "Wake Lock",
   "description": "Keep your computer awake while you work in VS Code.",
   "icon": "assets/icon.png",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "publisher": "farigab",
   "license": "SEE LICENSE IN LICENSE",
   "repository": {
