@@ -11,7 +11,7 @@ Run these checks on each operating system before a release. The VS Code status b
 5. Run **Wake Lock: Allow Sleep** and confirm the status bar changes back.
 6. Confirm normal sleep works again after the lock is disabled.
 7. Run **Wake Lock: Toggle** twice and confirm it switches states each time.
-8. Enable `wakeLock.activateOnStartup`, restart the Extension Development Host, and confirm the lock activates automatically. Turn the setting off afterward.
+8. Enable `farigab.wakeLock.activateOnStartup`, restart the Extension Development Host, and confirm the lock activates automatically. Turn the setting off afterward.
 9. Close the Extension Development Host while active and confirm the helper process exits.
 
 ## Windows

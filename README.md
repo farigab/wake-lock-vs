@@ -8,7 +8,7 @@ Commands:
 - **Wake Lock: Allow Sleep** stops it.
 - **Wake Lock: Toggle** switches between the two states.
 
-Set `wakeLock.activateOnStartup` to `true` to start the lock whenever VS Code opens. The lock ends when it is disabled or the extension host exits.
+Set `farigab.wakeLock.activateOnStartup` to `true` to start the lock whenever VS Code opens. The lock ends when it is disabled or the extension host exits.
 
 The extension uses `SetThreadExecutionState` through PowerShell on Windows, `caffeinate` on macOS, and `systemd-inhibit` on Linux.
 

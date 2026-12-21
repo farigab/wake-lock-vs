@@ -15,7 +15,7 @@ export function activate(context: vscode.ExtensionContext): void {
     vscode.commands.registerCommand('wakeLock.disable', disable)
   );
 
-  if (vscode.workspace.getConfiguration('wakeLock').get<boolean>('activateOnStartup')) {
+  if (vscode.workspace.getConfiguration('farigab.wakeLock').get<boolean>('activateOnStartup')) {
     enable();
   } else {
     updateStatus();

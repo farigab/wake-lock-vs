@@ -38,7 +38,7 @@
     "configuration": {
       "title": "Wake Lock",
       "properties": {
-        "wakeLock.activateOnStartup": {
+        "farigab.wakeLock.activateOnStartup": {
           "type": "boolean",
           "default": false,
           "description": "Keep the computer awake automatically when VS Code starts."
